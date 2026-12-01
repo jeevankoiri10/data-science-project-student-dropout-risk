@@ -1,4 +1,4 @@
-# Student Dropout & Macroeconomic Risk Analysis
+# Student Dropout Risk Analysis
 
 This project was developed for the **Foundations of Computer Science** course (MSc in Data Science, University of Milano-Bicocca) and submitted by **Jeevan Koiri** to Professors **Gianluca Della Vedova**, **Domenico Giorgio Sorrenti**, and **Davide Cozzi** in partial fulfillment of the course requirements.
 
